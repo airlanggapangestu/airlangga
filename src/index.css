@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "Noto Sans", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --color-brand: #c62828;
+  --color-brand-dark: #9f1d1d;
+  --color-ink: #1c1c1e;
+  --color-muted: #5f6368;
+  --color-line: #e3e3e6;
+
+  /* Banner: several drifting layers. Each loop starts and ends on the same keyframe. */
+  --animate-banner-a: banner-a 12s ease-in-out infinite;
+  --animate-banner-b: banner-b 15s ease-in-out infinite;
+  --animate-banner-c: banner-c 18s ease-in-out infinite;
+
+  @keyframes banner-a {
+    0%, 100% { transform: translate3d(-12%, -6%, 0) scale(1); }
+    50% { transform: translate3d(28%, 10%, 0) scale(1.18); }
+  }
+
+  @keyframes banner-b {
+    0%, 100% { transform: translate3d(30%, 8%, 0) scale(1.05); }
+    50% { transform: translate3d(-18%, -12%, 0) scale(0.92); }
+  }
+
+  @keyframes banner-c {
+    0%, 100% { transform: translate3d(0%, 14%, 0) rotate(0deg) scale(1); }
+    50% { transform: translate3d(14%, -10%, 0) rotate(25deg) scale(1.1); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-ink antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
