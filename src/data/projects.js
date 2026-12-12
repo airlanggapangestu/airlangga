@@ -7,7 +7,7 @@ export const projects = [
     id: "cat",
     slug: "cat",
     title: "Kursus CAT",
-    category: "Full Stack Development",
+    category: "Education, Exam Preparation, Web App",
     thumbnail: "/images/projects/cat/cat.png",
     thumbnailAlt: "Kursus CAT project cover",
     // summary: "[Placeholder] Short summary of the Kopdes project.",
@@ -35,10 +35,39 @@ export const projects = [
     githubUrl: "",
   },
   {
+    id: "Naralabs",
+    slug: "Naralabs",
+    title: "Naralabs",
+    category: "Stellar, Web3, Dev Tooling",
+    thumbnail: "/images/projects/naralabs/naralabs.png",
+    thumbnailAlt: "Casis project cover",
+    description: [
+      "If you have ever opened a Soroban contract on Stellar and stopped at a wall of XDR, you already know the problem Naralabs is trying to solve. Chain data is public, but it is not always legible, and legibility is what turns a protocol into a product people can ship on. Explorers that only show hashes and hex leave the hard work to the reader. We wanted the opposite: a place where events read like events, contracts feel inspectable, and decoding is a first-class feature instead of a weekend script.",
+    ],
+
+    techStack: ["[Placeholder]", "[Placeholder]"],
+    keyFeatures: [
+      "[Placeholder] Key feature one",
+      "[Placeholder] Key feature two",
+    ],
+    challenges: [
+      {
+        challenge: "[Placeholder] A technical challenge faced.",
+        solution: "[Placeholder] How it was solved.",
+      },
+    ],
+    gallery: [
+      { src: "/images/projects/casis/shot-1.svg", alt: "Casis screenshot 1" },
+      { src: "/images/projects/casis/shot-2.svg", alt: "Casis screenshot 2" },
+    ],
+    liveUrl: "",
+    githubUrl: "",
+  },
+  {
     id: "Psychotes",
     slug: "chess-mate",
     title: "Chess Mate",
-    category: "Full Stack Development",
+    category: "Game, Engine Analysis, Web App",
     thumbnail: "/images/projects/chess-mate/chess.png",
     thumbnailAlt: "Chess Mate project cover",
     // summary: "[Placeholder] Short summary of the Chess Mate project.",
@@ -71,43 +100,13 @@ export const projects = [
     liveUrl: "",
     githubUrl: "",
   },
-  {
-    id: "casis",
-    slug: "casis",
-    title: "Coming Soon",
-    category: "Backend Development",
-    thumbnail: "/images/projects/none.png",
-    thumbnailAlt: "Casis project cover",
-    summary: "[Placeholder] Short summary of the Casis project.",
-    description: [
-      "[Placeholder] Full description of the project, its purpose, and who it serves.",
-      "[Placeholder] Additional paragraph describing the architecture or main workflows.",
-    ],
-    role: "[Placeholder] Your role in this project.",
-    techStack: ["[Placeholder]", "[Placeholder]"],
-    keyFeatures: [
-      "[Placeholder] Key feature one",
-      "[Placeholder] Key feature two",
-    ],
-    challenges: [
-      {
-        challenge: "[Placeholder] A technical challenge faced.",
-        solution: "[Placeholder] How it was solved.",
-      },
-    ],
-    gallery: [
-      { src: "/images/projects/casis/shot-1.svg", alt: "Casis screenshot 1" },
-      { src: "/images/projects/casis/shot-2.svg", alt: "Casis screenshot 2" },
-    ],
-    liveUrl: "",
-    githubUrl: "",
-  },
+
   {
     id: "chess-mate",
     slug: "chess-mate",
-    title: "Chess Mate",
+    title: "Coming Soon",
     category: "Full Stack Development",
-    thumbnail: "/images/projects/chess-mate/chess.png",
+    thumbnail: "/images/projects/none.png",
     thumbnailAlt: "Placeholder project 4 cover",
     // summary: "[Placeholder] Short summary of this project.",
     description: ["[Placeholder] Full description of this project."],
