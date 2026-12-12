@@ -15,7 +15,7 @@ export default function Profile() {
     >
       <AnimatedBanner />
 
-      <div className="px-10 pb-12 sm:px-24 lg:px-40">
+      <div className="px-5 pb-12 sm:px-24 lg:px-40">
         <div className="flex flex-col">
           <img
             src={profile.photo}

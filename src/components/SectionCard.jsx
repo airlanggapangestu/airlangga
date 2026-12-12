@@ -7,7 +7,7 @@ const sectionMotion = {
   transition: { duration: 0.5, ease: 'easeOut' },
 };
 
-const DEFAULT_PADDING = 'px-10 sm:px-24 lg:px-40';
+const DEFAULT_PADDING = 'px-5 sm:px-24 lg:px-40';
 
 // Shared section wrapper: flat white section (no card, no radius, no border).
 // `padding` sets the section's horizontal padding (heading included).

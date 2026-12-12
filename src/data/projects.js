@@ -39,7 +39,7 @@ export const projects = [
     slug: "chess-mate",
     title: "Chess Mate",
     category: "Full Stack Development",
-    thumbnail: "/images/projects/none.png",
+    thumbnail: "/images/projects/chess-mate/chess.png",
     thumbnailAlt: "Chess Mate project cover",
     // summary: "[Placeholder] Short summary of the Chess Mate project.",
     description: [

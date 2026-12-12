@@ -4,8 +4,7 @@ import { ArrowRight } from "lucide-react";
 
 // Project card. Image-only hover treatment (white blur overlay + "View Details" button, no zoom).
 // `faded` fades the bottom of the image while the grid is collapsed, so the last visible row
-// looks as if more projects continue below. On touch devices (pointer-coarse) the overlay and
-// button stay visible, so no hover is needed.
+// looks as if more projects continue below. The hover overlay and button only show on hover/focus.
 const ProjectCard = memo(function ProjectCard({ project, faded = false }) {
   const { slug, title, category, summary, thumbnail, thumbnailAlt } = project;
   const detailPath = `/projects/${slug}`;
@@ -26,10 +25,10 @@ const ProjectCard = memo(function ProjectCard({ project, faded = false }) {
         />
         <span
           aria-hidden="true"
-          className="absolute inset-0 bg-white/50 opacity-0 backdrop-blur-[2px] transition duration-500 ease-out group-hover:opacity-100 group-focus-visible:opacity-100 pointer-coarse:bg-white/40 pointer-coarse:opacity-100 motion-reduce:transition-none"
+          className="absolute inset-0 bg-white/50 opacity-0 backdrop-blur-[2px] transition duration-500 ease-out group-hover:opacity-100 group-focus-visible:opacity-100 motion-reduce:transition-none"
         />
         <span className="absolute inset-0 flex items-center justify-center">
-          <span className="translate-y-2 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-medium text-ink opacity-0 shadow-sm transition duration-300 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100 pointer-coarse:translate-y-0 pointer-coarse:opacity-100 motion-reduce:transition-none">
+          <span className="translate-y-2 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-medium text-ink opacity-0 shadow-sm transition duration-300 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100 motion-reduce:transition-none">
             View Details
             <ArrowRight className="size-4" aria-hidden="true" />
           </span>
