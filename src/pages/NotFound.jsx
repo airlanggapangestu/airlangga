@@ -10,7 +10,7 @@ export default function NotFound() {
         <p className="text-muted">The page you are looking for does not exist or has moved.</p>
         <Link
           to="/"
-          className="mt-2 rounded-full border border-line bg-white px-5 py-2 text-sm font-medium text-ink transition hover:border-brand hover:text-brand focus-visible:outline-brand"
+          className="mt-2 rounded-full border border-line bg-white px-5 py-2 text-sm font-medium text-ink transition hover:border-ink hover:text-ink focus-visible:outline-brand"
         >
           Back to home
         </Link>

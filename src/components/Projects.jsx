@@ -61,7 +61,7 @@ export default function Projects() {
             onClick={toggleExpanded}
             aria-expanded={expanded}
             aria-controls="projects-grid"
-            className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-line bg-white px-5 py-2 text-sm font-medium text-ink transition hover:border-brand hover:text-brand focus-visible:outline-brand"
+            className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-line bg-white px-5 py-2 text-sm font-medium text-ink transition hover:bg-gray-100 focus-visible:outline-brand"
           >
             {expanded ? 'Show Less' : 'Show More'}
             <ChevronDown

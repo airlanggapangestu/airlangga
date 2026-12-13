@@ -43,7 +43,7 @@ const ProjectCard = memo(function ProjectCard({ project, faded = false }) {
         <h3 className="text-base font-semibold text-ink">
           <Link
             to={detailPath}
-            className="rounded hover:text-brand focus-visible:outline-brand"
+            className="rounded hover:text-ink focus-visible:outline-brand"
           >
             {title}
           </Link>

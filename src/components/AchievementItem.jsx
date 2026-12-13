@@ -1,31 +1,28 @@
 import { Maximize2 } from 'lucide-react';
 
-// Width of the certificate row on desktop, by how many images it holds.
-const DESKTOP_WIDTH = { 1: 'md:w-72', 2: 'md:w-96', 3: 'md:w-[28rem]' };
-
-// Date, title and description on the left; 1–3 certificates on the right, side by side
+// Every certificate has the same small fixed size, whatever the count (1–3).
+// Date, title and description on the left; certificates on the right, side by side
 // (stacked below the text on mobile, still side by side).
 export default function AchievementItem({ achievement, onPreview }) {
   const { date, title, description, images } = achievement;
   const shown = images.slice(0, 3);
-  const widthClass = DESKTOP_WIDTH[shown.length] ?? DESKTOP_WIDTH[3];
 
   return (
-    <article className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between md:gap-8">
-      <div className="min-w-0">
+    <article className="flex flex-col gap-5 md:flex-row md:items-center md:gap-10">
+      <div className="min-w-0 md:w-72 md:shrink-0">
         <p className="text-sm text-muted">{date}</p>
         <h3 className="mt-1 text-base font-semibold text-ink sm:text-lg">{title}</h3>
         <p className="mt-2 text-sm text-ink/85">{description}</p>
       </div>
 
-      <div className={`flex w-full shrink-0 gap-3 ${widthClass}`}>
+      <div className="flex shrink-0 gap-3">
         {shown.map((image) => (
           <button
             key={image.src}
             type="button"
             onClick={() => onPreview({ src: image.src, alt: image.alt })}
             aria-label={`View larger certificate: ${title}`}
-            className="group relative min-w-0 flex-1 cursor-zoom-in overflow-hidden rounded-lg border border-line bg-gray-100"
+            className="group relative w-24 shrink-0 cursor-zoom-in overflow-hidden rounded-lg border border-line bg-gray-100 sm:w-32 md:w-36"
           >
             <img
               src={image.src}

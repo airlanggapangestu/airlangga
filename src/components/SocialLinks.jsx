@@ -27,7 +27,7 @@ export default function SocialLinks() {
               href={href}
               aria-label={external ? `${label} (opens in a new tab)` : label}
               title={label}
-              className="flex size-10 items-center justify-center rounded-full border border-line text-muted transition duration-200 hover:-translate-y-0.5 hover:border-brand hover:text-brand focus-visible:outline-brand"
+              className="flex size-10 items-center justify-center rounded-full border border-line text-muted transition duration-200 hover:-translate-y-0.5 hover:bg-gray-100 hover:text-ink focus-visible:outline-brand"
               {...externalProps}
             >
               <Icon className="size-5" aria-hidden="true" />
